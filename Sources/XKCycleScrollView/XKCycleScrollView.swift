@@ -142,6 +142,10 @@ public class XKCycleScrollView: UIView {
             collectionView.scrollToItem(at: IndexPath(row: targetIndex, section: 0), at: .centeredHorizontally, animated: true)
         }
     }
+    
+    public func reloadData() {
+        collectionView.reloadData()
+    }
 }
 
 extension XKCycleScrollView {
